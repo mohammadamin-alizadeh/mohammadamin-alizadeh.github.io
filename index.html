@@ -1,11 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammadamin Alizadeh</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohammadamin Alizadeh is a computer engineering master's researcher working on digital twins, cyber-physical systems, and satellite attitude control.">
+  <title>Mohammadamin Alizadeh | Researcher</title>
+  <style>
+    :root { color-scheme: light; --ink:#182a34; --muted:#52636a; --accent:#14635f; --line:#d9e2df; --paper:#f7f9f7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    a:hover { color:#0b423f; }
+    a:focus-visible { outline:3px solid #d08a36; outline-offset:4px; }
+    .wrap { max-width:1050px; margin:auto; padding:0 28px; }
+    header { background:#fff; border-bottom:1px solid var(--line); }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-top:20px; padding-bottom:20px; }
+    .brand { color:var(--ink); font-weight:750; text-decoration:none; letter-spacing:-.02em; }
+    nav { display:flex; flex-wrap:wrap; gap:8px 20px; font-size:.88rem; }
+    nav a { color:var(--muted); text-decoration:none; }
+    .hero { padding:95px 0 78px; border-bottom:1px solid var(--line); }
+    .eyebrow, .section-label { color:var(--accent); font-size:.76rem; font-weight:750; letter-spacing:.13em; text-transform:uppercase; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { max-width:780px; margin:12px 0 20px; font-family:Georgia,serif; font-size:clamp(2.8rem,7vw,5.5rem); font-weight:400; line-height:1.05; letter-spacing:-.045em; }
+    .lead { max-width:730px; color:var(--muted); font-size:clamp(1.05rem,2vw,1.25rem); }
+    .links { display:flex; flex-wrap:wrap; gap:12px 22px; margin-top:28px; font-weight:650; }
+    section { padding:68px 0; border-bottom:1px solid var(--line); }
+    .section-grid { display:grid; grid-template-columns:210px 1fr; gap:40px; }
+    h2 { font-family:Georgia,serif; font-size:2rem; font-weight:400; line-height:1.2; letter-spacing:-.025em; }
+    h3 { font-size:1.15rem; line-height:1.4; margin-bottom:8px; }
+    .section-content > :last-child, .entry > :last-child { margin-bottom:0; }
+    .muted { color:var(--muted); }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; padding:0; list-style:none; }
+    .tags li { border:1px solid #c8d9d4; border-radius:99px; padding:5px 12px; color:#285952; font-size:.88rem; background:#fff; }
+    .entry + .entry { margin-top:35px; padding-top:32px; border-top:1px solid var(--line); }
+    .status { display:inline-block; margin-bottom:10px; color:var(--accent); font-size:.78rem; font-weight:750; text-transform:uppercase; letter-spacing:.08em; }
+    .entry ul { padding-left:20px; }
+    .entry li + li { margin-top:8px; }
+    .education-meta { color:var(--muted); margin-bottom:8px; }
+    footer { padding:30px 0 45px; color:var(--muted); font-size:.88rem; }
+    @media (max-width:720px) { .top { align-items:flex-start; flex-direction:column; } .hero { padding:65px 0 55px; } section { padding:50px 0; } .section-grid { grid-template-columns:1fr; gap:10px; } h2 { margin-bottom:10px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
 </head>
 <body>
-    hello world
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#top">Mohammadamin Alizadeh</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <div class="wrap">
+      <div class="hero">
+        <div class="eyebrow">Computer engineering · Shahid Beheshti University</div>
+        <h1>Mohammadamin<br>Alizadeh</h1>
+        <p class="lead">M.Sc. researcher in computer engineering working on cyber-physical systems, digital twins, embedded systems, and co-simulation.</p>
+        <div class="links"><a href="#research">Explore my research ↓</a><a href="mohammadamin-alizadeh-cv.pdf">Download CV ↓</a><a href="mailto:mohammadaminalizadeh1378@gmail.com">Get in touch ↗</a></div>
+      </div>
+      <section id="about" class="section-grid">
+        <div><span class="section-label">01 / Profile</span><h2>About</h2></div>
+        <div class="section-content">
+          <p>I am a master's student in Computer Engineering at Shahid Beheshti University in Tehran, Iran. My research brings together simulation, digital twins, and learning-based methods to study reliable engineered systems under uncertainty.</p>
+          <p>My thesis uses satellite attitude control as a case study for digital-twin design and deterministic co-simulation. I am interested in doctoral research in cyber-physical systems, digital twins, embedded systems, and simulation-based evaluation.</p>
+          <ul class="tags" aria-label="Research interests"><li>Cyber-physical systems</li><li>Digital twins</li><li>Embedded systems</li><li>Co-simulation</li><li>Embedded systems</li></ul>
+        </div>
+      </section>
+      <section id="research" class="section-grid">
+        <div><span class="section-label">02 / Research</span><h2>Selected work</h2></div>
+        <div class="section-content">
+          <article class="entry">
+            <span class="status">Master's thesis · Ongoing</span>
+            <h3>A hybrid digital twin for satellite attitude control</h3>
+            <p>I am developing a closed-loop digital twin for satellite ADCS that combines physics-based and data-driven models. I built a deterministic, bidirectional STK–ROS 2 bridge and a lockstep workflow connecting the mission scenario, MATLAB/Simulink twin, and scheduler.</p>
+            <ul><li>Designed startup and runtime checks for frame and unit mismatches, evaluated with six injected interface mismatches.</li><li>Proposed Attitude-Coupled Access Verification to assess ADCS design in mission scenarios. Across 10 generated scenarios, a dynamics-aware scheduler increased capture rate by a median of 19.95 percentage points.</li><li>Reduced the lockstep loop step to 57.7 ms, 11 times faster than an earlier version, and am investigating Gaussian Process Regression for model fidelity and adaptation.</li></ul>
+            <div class="links"><a href="digital-twin.html">Read about the project →</a><a href="https://github.com/SBU-CPS-Lab/stk-ros2-bridge" target="_blank" rel="noopener noreferrer">Explore the code on GitHub ↗</a></div>
+          </article>
+
+        </div>
+      </section>
+      <section id="publications" class="section-grid">
+        <div><span class="section-label">03 / Publications</span><h2>Writing</h2></div>
+        <div class="section-content"><article class="entry"><span class="status">Conference paper · Accepted for oral presentation</span><h3>Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop</h3><p><strong>M. Alizadeh</strong>, S.-H. Attarzadeh-Niaki, and M. Sayanjali.<br><span class="muted">Accepted for oral presentation at the 31st International Computer Conference, Computer Society of Iran (CSICC 2026).</span></p><a href="https://github.com/SBU-CPS-Lab/stk-ros2-bridge" target="_blank" rel="noopener noreferrer">Code ↗</a></article></div>
+      </section>
+      <section id="education" class="section-grid">
+        <div><span class="section-label">04 / Background</span><h2>Education</h2></div>
+        <div class="section-content">
+          <article class="entry"><h3>Shahid Beheshti University</h3><p class="education-meta">Tehran, Iran · September 2024 – expected September 2027</p><p>M.Sc. in Computer Engineering, Computer Systems Architecture<br>Thesis: A Hybrid Digital Twin for the Attitude Determination and Control Subsystem (ADCS) of a Satellite.<br>Supervisor: Dr. Seyed-Hosein Attarzadeh-Niaki · Advisor: Dr. Mohammad Sayanjali</p></article>
+          <article class="entry"><h3>Islamic Azad University, Urmia Branch</h3><p class="education-meta">Urmia, Iran · September 2019 – July 2024</p><p>B.Sc. in Computer Engineering.</p></article>
+        </div>
+      </section>
+      <section id="skills" class="section-grid">
+        <div><span class="section-label">05 / Methods</span><h2>Skills &amp; tools</h2></div>
+        <div class="section-content"><p><strong>Programming:</strong> Python, MATLAB, C/C++, Bash</p><p><strong>Research tools:</strong> MATLAB/Simulink, STK, ROS 2 Humble, deterministic co-simulation</p><p><strong>Data-driven modeling:</strong> Gaussian Process Regression</p><p><strong>Research:</strong> Simulation design, quantitative evaluation, literature review, technical writing, Git and LaTeX</p></div>
+      </section>
+      <section id="contact" class="section-grid">
+        <div><span class="section-label">06 / Contact</span><h2>Connect</h2></div>
+        <div class="section-content"><p>I welcome conversations about research in digital twins, cyber-physical systems, and autonomous systems.</p><div class="links"><a href="mailto:mohammadaminalizadeh1378@gmail.com">Email ↗</a><a href="https://scholar.google.com/citations?user=efOx-xwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href="https://github.com/mohammadamin-alizadeh" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://orcid.org/0009-0007-2694-2409" target="_blank" rel="noopener noreferrer">ORCID ↗</a></div><p class="muted">University email: <a href="mailto:mohammada.alizadeh@mail.sbu.ac.ir">mohammada.alizadeh@mail.sbu.ac.ir</a></p></div>
+      </section>
+      <footer>© 2026 Mohammadamin Alizadeh</footer>
+    </div>
+  </main>
 </body>
 </html>

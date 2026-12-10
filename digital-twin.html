@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Research on deterministic co-simulation and a hybrid digital twin for satellite attitude control."><title>Digital Twin Research | Mohammadamin Alizadeh</title>
+  <style>
+    :root { color-scheme: light; --ink:#182a34; --muted:#52636a; --accent:#14635f; --line:#d9e2df; --paper:#f7f9f7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    a:hover { color:#0b423f; }
+    a:focus-visible { outline:3px solid #d08a36; outline-offset:4px; }
+    .wrap { max-width:1050px; margin:auto; padding:0 28px; }
+    header { background:#fff; border-bottom:1px solid var(--line); }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-top:20px; padding-bottom:20px; }
+    .brand { color:var(--ink); font-weight:750; text-decoration:none; letter-spacing:-.02em; }
+    nav { display:flex; flex-wrap:wrap; gap:8px 20px; font-size:.88rem; }
+    nav a { color:var(--muted); text-decoration:none; }
+    .hero { padding:95px 0 78px; border-bottom:1px solid var(--line); }
+    .eyebrow, .section-label { color:var(--accent); font-size:.76rem; font-weight:750; letter-spacing:.13em; text-transform:uppercase; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { max-width:780px; margin:12px 0 20px; font-family:Georgia,serif; font-size:clamp(2.8rem,7vw,5.5rem); font-weight:400; line-height:1.05; letter-spacing:-.045em; }
+    .lead { max-width:730px; color:var(--muted); font-size:clamp(1.05rem,2vw,1.25rem); }
+    .links { display:flex; flex-wrap:wrap; gap:12px 22px; margin-top:28px; font-weight:650; }
+    section { padding:68px 0; border-bottom:1px solid var(--line); }
+    .section-grid { display:grid; grid-template-columns:210px 1fr; gap:40px; }
+    h2 { font-family:Georgia,serif; font-size:2rem; font-weight:400; line-height:1.2; letter-spacing:-.025em; }
+    h3 { font-size:1.15rem; line-height:1.4; margin-bottom:8px; }
+    .section-content > :last-child, .entry > :last-child { margin-bottom:0; }
+    .muted { color:var(--muted); }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; padding:0; list-style:none; }
+    .tags li { border:1px solid #c8d9d4; border-radius:99px; padding:5px 12px; color:#285952; font-size:.88rem; background:#fff; }
+    .entry + .entry { margin-top:35px; padding-top:32px; border-top:1px solid var(--line); }
+    .status { display:inline-block; margin-bottom:10px; color:var(--accent); font-size:.78rem; font-weight:750; text-transform:uppercase; letter-spacing:.08em; }
+    .entry ul { padding-left:20px; }
+    .entry li + li { margin-top:8px; }
+    .education-meta { color:var(--muted); margin-bottom:8px; }
+    footer { padding:30px 0 45px; color:var(--muted); font-size:.88rem; }
+    @media (max-width:720px) { .top { align-items:flex-start; flex-direction:column; } .hero { padding:65px 0 55px; } section { padding:50px 0; } .section-grid { grid-template-columns:1fr; gap:10px; } h2 { margin-bottom:10px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head><body><header><div class="wrap top"><a class="brand" href="index.html">Mohammadamin Alizadeh</a><nav aria-label="Navigation"><a href="index.html#research">← Research</a><a href="index.html#publications">Publications</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="wrap"><div class="hero"><div class="eyebrow">Master's thesis · Ongoing</div><h1>Digital twins for engineered systems</h1><p class="lead">A satellite attitude-control case study in deterministic co-simulation, interface validation, and mission-aware evaluation.</p><div class="links"><a href="https://github.com/SBU-CPS-Lab/stk-ros2-bridge" target="_blank" rel="noopener noreferrer">View the code ↗</a><a href="index.html#publications">Related paper →</a></div></div>
+<section class="section-grid"><div><span class="section-label">01 / Motivation</span><h2>The problem</h2></div><div class="section-content"><p>Evaluating a cyber-physical system often requires several tools to work together. Inconsistent timing, coordinate frames, or units can make results difficult to reproduce or interpret. My thesis investigates these issues through a hybrid digital twin of a satellite's Attitude Determination and Control Subsystem (ADCS).</p><p>The broader goal is to connect physics-based and data-driven models in a closed loop and support more reliable analysis of engineered systems.</p></div></section>
+<section class="section-grid"><div><span class="section-label">02 / Method</span><h2>How it works</h2></div><div class="section-content"><p>I built an open-source, bidirectional bridge between STK and ROS 2. A barrier coordinates the STK mission scenario, a MATLAB/Simulink ADCS twin, and a scheduler in lockstep; runs from the same initial state are reproducible, including runs with injected faults.</p><div style="border:1px solid #c8d9d4;background:#fff;border-radius:8px;padding:20px;margin:24px 0"><strong>Co-simulation workflow</strong><p style="margin:12px 0 0">STK mission scenario ↔ STK–ROS 2 bridge ↔ ROS 2 / lockstep barrier ↔ ADCS twin and scheduler</p></div><p>I also designed startup validation and a runtime residual guard for frame and unit conventions, and evaluated these checks using six injected interface mismatches.</p></div></section>
+<section class="section-grid"><div><span class="section-label">03 / Evaluation</span><h2>Selected results</h2></div><div class="section-content"><p>I proposed Attitude-Coupled Access Verification to evaluate ADCS design using mission scenarios. Across 10 generated scenarios, a kinematic scheduler failed to capture 22.3% of attempted targets; a dynamics-aware scheduler increased capture rate by a median of 19.95 percentage points.</p><p>Profiling sensing, actuation, and barrier wait helped reduce a lockstep step to 57.7 ms, 11 times faster than an earlier version. These results describe the evaluated scenarios and implementation, rather than a general guarantee.</p></div></section>
+<section class="section-grid"><div><span class="section-label">04 / Next steps</span><h2>Continuing work</h2></div><div class="section-content"><p>I am investigating Gaussian Process Regression and related learning-based components to improve model fidelity and adaptation under uncertainty. My broader research interests include self-adaptive systems and safe learning-based decision-making.</p><p><strong>Related work:</strong> M. Alizadeh, S.-H. Attarzadeh-Niaki, and M. Sayanjali, “Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop,” accepted for oral presentation at CSICC 2026.</p></div></section><footer>© 2026 Mohammadamin Alizadeh · <a href="index.html">Back to home</a></footer></main></body></html>
