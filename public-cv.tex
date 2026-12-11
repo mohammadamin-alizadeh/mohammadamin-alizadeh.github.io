@@ -31,9 +31,7 @@
 % Header
 \begin{flushleft}
 \textbf{\LARGE Mohammadamin Alizadeh}\\[2pt] % Name
-PhD Applicant | Computer Science / Electrical \& Computer Engineering\\
-Master's student, Shahid Beheshti University, Tehran, Iran
-\\
+M.Sc. Student in Computer Engineering, Shahid Beheshti University, Tehran, Iran\\
 \href{mailto:mohammadaminalizadeh1378@gmail.com}{mohammadaminalizadeh1378@gmail.com}
 | \href{https://mohammadamin-alizadeh.github.io/}{Website}
 | \href{https://scholar.google.com/citations?user=efOx-xwAAAAJ\&hl=en}{Google Scholar}
@@ -44,7 +42,7 @@ Master's student, Shahid Beheshti University, Tehran, Iran
 % Research Profile Section
 \section*{RESEARCH PROFILE}
 \noindent
-M.Sc.\ researcher in Computer Engineering focused on cyber-physical systems, digital twins, embedded systems, and co-simulation. Current thesis research develops a digital twin for a satellite Attitude Determination and Control Subsystem (ADCS), including an open-source, deterministic STK to ROS~2 co-simulation bridge that puts attitude control in the mission analysis loop.
+M.Sc.\ student in Computer Engineering researching simulation-based integration and mission-level evaluation for a satellite ADCS. Implemented an open-source, deterministic STK--ROS~2 co-simulation bridge.
 
 % Research Interests Section
 \section*{RESEARCH INTERESTS}
@@ -57,29 +55,28 @@ Cyber-Physical Systems, Digital Twins, Embedded Systems, Co-Simulation
 \section*{EDUCATION}
 \noindent
 \textbf{M.Sc. in Computer Engineering -- Computer Systems Architecture} \hfill Sep 2024 | Expected Sep 2027\\
-Shahid Beheshti University, Tehran, Iran \hfill \\
-Thesis Title: A Hybrid Digital Twin for the Attitude Determination and Control Subsystem (ADCS) of a Satellite.\\
-Supervisor: Dr. Seyed-Hosein Attarzadeh-Niaki \\
-Advisor: Dr. Mohammad Sayanjali
+Shahid Beheshti University, Tehran, Iran \hfill
+Thesis: Hybrid Digital Twin for the Attitude Determination and Control Subsystem (ADCS) of a Satellite\\
+Supervisor: Dr. Seyed-Hosein Attarzadeh-Niaki; Advisor: Dr. Mohammad Sayanjali
 % Additional info
 \noindent\\\\
 \textbf{B.Sc. in Computer Engineering} \hfill Sep 2019 | July 2024\\
-Islamic Azad University, Urmia Branch, Urmia, Iran \hfill \\
+Islamic Azad University, Urmia Branch, Urmia, Iran \hfill
+% Project: TBD
 % \\
 % Project Title:
 
 % Research Experience Section
 \section*{RESEARCH EXPERIENCE}
 \noindent
-\textbf{Master's Thesis Research: Digital Twin for Satellite ADCS} \hfill Tehran, Iran\\
-\textit{Shahid Beheshti University} \hfill Ongoing
+\textbf{Master's Thesis Research: Digital Twin for Satellite ADCS}\\
+\textit{Shahid Beheshti University | Tehran, Iran | Ongoing}
 \begin{itemize}
-    \item Developing a hybrid digital-twin architecture for satellite attitude determination and control, linking physics-based and data-driven models in a closed loop.
-    \item Built an open-source, bidirectional bridge between STK 12.6 and ROS~2 Humble (Python/rclpy) over STK's Object Model and Connect interfaces, advancing the STK scenario, a MATLAB/Simulink ADCS twin and a scheduler in lockstep through a barrier; repeated runs, faulted ones included, are identical from the same initial state (\href{https://github.com/mohammadamin-alizadeh/DT-ADCS}{GitHub}).
-    \item Designed two layers of checks for frame and unit conventions that STK accepts silently (startup validation and a runtime residual guard in the twin), evaluated with six injected interface mismatches.
-    \item Proposed Attitude-Coupled Access Verification (ACAV), which reuses the mission team's STK scenario to evaluate ADCS design: over 10 generated scenarios a kinematic scheduler failed to capture 22.3\% of attempted targets, and a dynamics-aware scheduler raised the capture rate by a median of 19.95 percentage points.
-    \item Profiled the loop's cost into sensing, actuation and barrier wait, reducing a lockstep step to 57.7~ms, 11 times faster than an earlier version.
-    \item Investigating Gaussian Process Regression and related learning-based components to improve model fidelity and adaptation under uncertainty and disturbances.
+    \item Conducting thesis research on a hybrid digital-twin architecture for a satellite Attitude Determination and Control Subsystem (ADCS), focusing on simulation-based integration and mission-level evaluation.
+    \item Implemented an open-source, bidirectional STK--ROS~2 bridge using Python (\texttt{rclpy}), STK Object Model (COM), and Connect interfaces, integrating STK 12.6, ROS~2 Humble, MATLAB/Simulink, and an ADCS scheduling component in a barrier-synchronized, lockstep co-simulation framework (\href{https://github.com/SBU-CPS-Lab/stk-ros2-bridge}{SBU-CPS-Lab/stk-ros2-bridge}).
+    \item Established repeatable lockstep execution from identical initial STK states and implemented startup convention checks and a runtime attitude-residual guard. Six injected interface mismatches were used to evaluate the runtime guard and co-simulation loop; a distance-unit mismatch passed undetected.
+    \item Proposed \textbf{Attitude-Coupled Access Verification (ACAV)} to evaluate imaging-mission feasibility under attitude dynamics and settling constraints. Across 10 seeded scenarios, dynamics-aware scheduling improved median capture rate by 19.95 percentage points; kinematic scheduling failed to capture 22.3\% of attempted targets.
+    \item Profiled the co-simulation pipeline: the mean lockstep step took 57.7~ms, about 11$\times$ faster than the earlier implementation (658.1~ms per step).
 \end{itemize}
 
 % The following prospective work is omitted from the public CV until completed.
@@ -113,7 +110,7 @@ Islamic Azad University, Urmia Branch, Urmia, Iran \hfill \\
 \noindent
 \textbf{Conference Papers (Accepted)}
 \begin{itemize}
-    \item \textbf{M. Alizadeh}, S.-H. Attarzadeh-Niaki, and M. Sayanjali, ``Deterministic STK to ROS~2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop,'' accepted for oral presentation at the \textit{31st International Computer Conference, Computer Society of Iran (CSICC 2026)}. Code: \href{https://github.com/SBU-CPS-Lab/stk-ros2-bridge}{https://github.com/SBU-CPS-Lab/stk-ros2-bridge}
+    \item \textbf{M. Alizadeh}, S.-H. Attarzadeh-Niaki, and M. Sayanjali, ``Deterministic STK to ROS~2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop,'' accepted for oral presentation at the \textit{30th International Computer Conference (CSICC 2026)}, Computer Society of Iran, December 2026. Code: \href{https://github.com/SBU-CPS-Lab/stk-ros2-bridge}{SBU-CPS-Lab/stk-ros2-bridge}
 \end{itemize}
 % Prospective manuscripts are omitted from the public CV until completed.
 % \noindent
@@ -127,30 +124,6 @@ Islamic Azad University, Urmia Branch, Urmia, Iran \hfill \\
 % \begin{itemize}
 %     \item Author, A., \& Author, B. (Year). Title. Journal, Vol(No), pages.
 % \end{itemize}
-
-% Selected Courses Section (grades out of 20)
-\section*{SELECTED COURSES}
-\noindent
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
-\textbf{M.Sc. Courses} & \textbf{B.Sc. Courses}\\
-\begin{itemize}[leftmargin=*]
-    \item Computer Network Security
-    \item Seminar
-    \item Parallel Processing
-    \item Modeling and Evaluation of Software Systems
-    \item Advanced Computer Architecture
-    \item Advanced VLSI Circuit Design
-\end{itemize}
-&
-\begin{itemize}[leftmargin=*]
-    \item Information Retrieval and Web Search
-    \item Database System Implementation
-    \item Research Methods and Presentation
-    \item Design and Analysis of Systems
-    \item MATLAB Programming Workshop
-    \item Microprocessors and Assembly Language
-\end{itemize}
-\end{tabularx}
 
 % Awards Section (template, fill in when ready)
 % \section*{AWARDS}
@@ -175,13 +148,26 @@ Islamic Azad University, Urmia Branch, Urmia, Iran \hfill \\
 % Skills Section
 \section*{TECHNICAL AND RESEARCH SKILLS}
 \begin{itemize}
-    \item \textbf{Programming and scientific computing:} Python, MATLAB, C/C++, Bash Script
-    \item \textbf{Modeling and simulation:} MATLAB/Simulink, Systems Tool Kit (AGI STK), CARLA, deterministic multi-tool co-simulation
-    \item \textbf{Robotics and middleware:} ROS~2 Humble (rclpy, topics, services, /clock), STK Object Model (COM) and Connect automation, ROS Toolbox for MATLAB
-    \item \textbf{Machine learning:} Gaussian Process Regression
-    % Reinforcement-learning research workflows
-    \item \textbf{Tools:} Git/GitHub, \LaTeX
-    \item \textbf{Research methods:} Simulation design, experiment planning, quantitative evaluation, literature review, technical writing
+    \item \textbf{Programming:} Python (\texttt{rclpy}), MATLAB
+    \item \textbf{Modeling and simulation:} MATLAB/Simulink, Systems Tool Kit (STK 12.6), multi-tool co-simulation
+    \item \textbf{Robotics and system integration:} ROS~2 Humble, ROS~2 topics and services, STK Object Model (COM), STK Connect
+    \item \textbf{Development tools:} Git, GitHub, \LaTeX
+    \item \textbf{Research methods:} Co-simulation design, scenario-based experimentation, interface validation, performance profiling, quantitative evaluation
 \end{itemize}
+
+% \section*{REFERENCES}
+% \textbf{Dr. Seyed-Hosein Attarzadeh-Niaki}\\
+% \textit{Assistant Professor, Computer Science and Engineering, Shahid Beheshti University, Tehran, Iran}\\
+% E-mail: \href{mailto:h_attarzadeh@sbu.ac.ir}{h\_attarzadeh@sbu.ac.ir}\\
+% Scholar Profile: \href{https://scholar.google.com/citations?user=C51ASWgAAAAJ}{Google Scholar}\\ \\
+% \textbf{Prof. Mehran Alidoostnia}\\
+% \textit{Assistant Professor, Computer Science and Engineering, Shahid Beheshti University, Tehran, Iran}\\
+% E-mail: \href{mailto:alidoostnia@sbu.ac.ir}{alidoostnia@sbu.ac.ir}\\
+% Scholar Profiles: \href{https://facultymembers.sbu.ac.ir/alidoost/}{Personal Page} | \href{https://scholar.google.com/citations?user=Gx87T8wAAAAJ&hl=en}{Google Scholar}
+% \\ \\
+% \textbf{Prof. \# Name}\\
+% \textit{\#Position, \# Department, \# University, \# City, \# Country}\\
+% E-mail: \href{mailto:name@XXX.XX}{name@XXX.XX}\\
+% Scholar Profiles: \href{related link}{Personal Page} | \href{related link}{Google Scholar}
 
 \end{document}

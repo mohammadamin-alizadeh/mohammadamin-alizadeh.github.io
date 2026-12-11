@@ -57,15 +57,15 @@
       <div class="hero">
         <div class="eyebrow">Computer engineering · Shahid Beheshti University</div>
         <h1>Mohammadamin<br>Alizadeh</h1>
-        <p class="lead">M.Sc. researcher in computer engineering working on cyber-physical systems, digital twins, embedded systems, and co-simulation.</p>
+        <p class="lead">M.Sc. student in Computer Engineering researching simulation-based integration and mission-level evaluation for a satellite ADCS. I implemented an open-source, deterministic STK–ROS 2 co-simulation bridge.</p>
         <div class="links"><a href="#research">Explore my research ↓</a><a href="mohammadamin-alizadeh-cv.pdf">Download CV ↓</a><a href="mailto:mohammadaminalizadeh1378@gmail.com">Get in touch ↗</a></div>
       </div>
       <section id="about" class="section-grid">
         <div><span class="section-label">01 / Profile</span><h2>About</h2></div>
         <div class="section-content">
-          <p>I am a master's student in Computer Engineering at Shahid Beheshti University in Tehran, Iran. My research brings together simulation, digital twins, and learning-based methods to study reliable engineered systems under uncertainty.</p>
-          <p>My thesis uses satellite attitude control as a case study for digital-twin design and deterministic co-simulation. I am interested in doctoral research in cyber-physical systems, digital twins, embedded systems, and simulation-based evaluation.</p>
-          <ul class="tags" aria-label="Research interests"><li>Cyber-physical systems</li><li>Digital twins</li><li>Embedded systems</li><li>Co-simulation</li><li>Embedded systems</li></ul>
+          <p>I am a master's student in Computer Engineering at Shahid Beheshti University in Tehran, Iran. My research focuses on integrating simulation tools and evaluating satellite attitude-control systems at the mission level.</p>
+          <p>My thesis uses satellite attitude control as a case study for digital-twin design and deterministic co-simulation. My current work studies how attitude dynamics and settling constraints affect imaging-mission feasibility.</p>
+          <ul class="tags" aria-label="Research interests"><li>Cyber-physical systems</li><li>Digital twins</li><li>Embedded systems</li><li>Co-simulation</li></ul>
         </div>
       </section>
       <section id="research" class="section-grid">
@@ -75,7 +75,7 @@
             <span class="status">Master's thesis · Ongoing</span>
             <h3>A hybrid digital twin for satellite attitude control</h3>
             <p>I am developing a closed-loop digital twin for satellite ADCS that combines physics-based and data-driven models. I built a deterministic, bidirectional STK–ROS 2 bridge and a lockstep workflow connecting the mission scenario, MATLAB/Simulink twin, and scheduler.</p>
-            <ul><li>Designed startup and runtime checks for frame and unit mismatches, evaluated with six injected interface mismatches.</li><li>Proposed Attitude-Coupled Access Verification to assess ADCS design in mission scenarios. Across 10 generated scenarios, a dynamics-aware scheduler increased capture rate by a median of 19.95 percentage points.</li><li>Reduced the lockstep loop step to 57.7 ms, 11 times faster than an earlier version, and am investigating Gaussian Process Regression for model fidelity and adaptation.</li></ul>
+            <ul><li>Implemented startup convention checks and a runtime attitude-residual guard. Six injected interface mismatches were used to evaluate the guard and co-simulation loop; a distance-unit mismatch passed undetected.</li><li>Proposed Attitude-Coupled Access Verification to assess ADCS design in mission scenarios. Across 10 generated scenarios, a dynamics-aware scheduler increased capture rate by a median of 19.95 percentage points.</li><li>Profiled the co-simulation pipeline: the mean lockstep step took 57.7 ms, about 11 times faster than the earlier implementation (658.1 ms per step).</li></ul>
             <div class="links"><a href="digital-twin.html">Read about the project →</a><a href="https://github.com/SBU-CPS-Lab/stk-ros2-bridge" target="_blank" rel="noopener noreferrer">Explore the code on GitHub ↗</a></div>
           </article>
 
@@ -83,7 +83,7 @@
       </section>
       <section id="publications" class="section-grid">
         <div><span class="section-label">03 / Publications</span><h2>Writing</h2></div>
-        <div class="section-content"><article class="entry"><span class="status">Conference paper · Accepted for oral presentation</span><h3>Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop</h3><p><strong>M. Alizadeh</strong>, S.-H. Attarzadeh-Niaki, and M. Sayanjali.<br><span class="muted">Accepted for oral presentation at the 30th International Computer Conference, Computer Society of Iran (CSICC 2026).</span></p><a href="https://github.com/SBU-CPS-Lab/stk-ros2-bridge" target="_blank" rel="noopener noreferrer">Code ↗</a></article></div>
+        <div class="section-content"><article class="entry"><span class="status">Conference paper · Accepted for oral presentation</span><h3>Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop</h3><p><strong>M. Alizadeh</strong>, S.-H. Attarzadeh-Niaki, and M. Sayanjali.<br><span class="muted">Accepted for oral presentation at the 30th International Computer Conference (CSICC 2026), Computer Society of Iran, December 2026.</span></p><a href="https://github.com/SBU-CPS-Lab/stk-ros2-bridge" target="_blank" rel="noopener noreferrer">Code ↗</a></article></div>
       </section>
       <section id="education" class="section-grid">
         <div><span class="section-label">04 / Background</span><h2>Education</h2></div>
@@ -94,13 +94,13 @@
       </section>
       <section id="skills" class="section-grid">
         <div><span class="section-label">05 / Methods</span><h2>Skills &amp; tools</h2></div>
-        <div class="section-content"><p><strong>Programming:</strong> Python, MATLAB, C/C++, Bash</p><p><strong>Research tools:</strong> MATLAB/Simulink, STK, ROS 2 Humble, deterministic co-simulation</p><p><strong>Data-driven modeling:</strong> Gaussian Process Regression</p><p><strong>Research:</strong> Simulation design, quantitative evaluation, literature review, technical writing, Git and LaTeX</p></div>
+        <div class="section-content"><p><strong>Programming:</strong> Python (rclpy), MATLAB</p><p><strong>Modeling and simulation:</strong> MATLAB/Simulink, Systems Tool Kit (STK 12.6), multi-tool co-simulation</p><p><strong>Robotics and system integration:</strong> ROS 2 Humble, ROS 2 topics and services, STK Object Model (COM), STK Connect</p><p><strong>Development and research:</strong> Git, GitHub, LaTeX, co-simulation design, scenario-based experimentation, interface validation, performance profiling, quantitative evaluation</p></div>
       </section>
       <section id="contact" class="section-grid">
         <div><span class="section-label">06 / Contact</span><h2>Connect</h2></div>
         <div class="section-content"><p>I welcome conversations about research in digital twins, cyber-physical systems, and co-simulation.</p><div class="links"><a href="mailto:mohammadaminalizadeh1378@gmail.com">Email ↗</a><a href="https://scholar.google.com/citations?user=efOx-xwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href="https://github.com/mohammadamin-alizadeh" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://orcid.org/0009-0007-2694-2409" target="_blank" rel="noopener noreferrer">ORCID ↗</a></div><p class="muted">University email: <a href="mailto:mohammada.alizadeh@mail.sbu.ac.ir">mohammada.alizadeh@mail.sbu.ac.ir</a></p></div>
       </section>
-      <footer>© 2026 Mohammadamin Alizadeh · <time datetime="2026-12-10">Last updated: December 10, 2026</time></footer>
+      <footer>© 2026 Mohammadamin Alizadeh · <time datetime="2026-12-11">Last updated: December 11, 2026</time></footer>
     </div>
   </main>
 </body>
